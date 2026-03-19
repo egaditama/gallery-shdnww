@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+/* CSS Reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    line-height: 1.6;
+    color: #F5F5F5;
+    background: #0b0b0b;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p {
+    font-weight: 300;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+header {
+    width: 100%;
+    top: 0;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+header div {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+header div button{
+    background: 0;
+    border: 0;
+    padding: 5px 10px;
+    border: #F5F5F5 2px solid;
+    color: #F5F5F5;
+    border-radius: 100px;
+    cursor: pointer;
+    font-size: 12px;
+    -webkit-transition: background-color 100ms ease-out;
+    -moz-transition: background-color 100ms ease-out;
+    -o-transition: background-color 100ms ease-out;
+    transition: background-color 100ms ease-out;
+}
+
+header div button:hover {
+    background-color: #F5F5F5;
+    color: #0b0b0b;
+}
+
+main img {
+    box-shadow: rgba(68, 68, 68, 0.2) 0px 7px 29px 0px;
+}
